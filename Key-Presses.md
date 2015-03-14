@@ -1,4 +1,4 @@
-#summary Key press overview
+# Key Press Overview
 
 If you are running emulator, make sure you use positional keyboard.
 
